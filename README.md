@@ -1,4 +1,4 @@
-<img width="266" height="72" alt="megaa" src="https://github.com/user-attachments/assets/7472d6b4-9dbd-42cf-8e4f-57d0f8645fee" /># EXPT-5-Speech-Recognition-using-Python
+# EXPT-5-Speech-Recognition-using-Python
 
 # AIM: 
 
